@@ -1,0 +1,7 @@
+start = 0;
+ends = 100;
+steps = 25
+
+for i = start to ends step steps:
+   show i;
+end

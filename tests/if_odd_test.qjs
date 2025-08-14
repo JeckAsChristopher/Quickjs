@@ -1,0 +1,7 @@
+num = 7;
+
+if num % 2 == 1:
+    show "Odd";
+elseif num % 2 == 0:
+    show "Even";
+end

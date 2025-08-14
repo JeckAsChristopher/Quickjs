@@ -1,0 +1,6 @@
+func greet:
+    input "What your name? ";
+    show "Hi! " and input;
+end
+
+greet;

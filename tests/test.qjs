@@ -1,0 +1,11 @@
+input "Loop (Yes/No): ";
+if input == "Yes":
+    for i = 0 to -100 step -30:
+        show i;
+    end
+    show "Done!";
+else if input == "No":
+    show "Okay!";
+else:
+    show "Invalid Input!";
+end

@@ -1,0 +1,4 @@
+input "Enter file to open: ";
+file = input;
+content = file.open;
+show content;

@@ -1,0 +1,3 @@
+FROM testpkg
+IMPORT greet
+greet;
